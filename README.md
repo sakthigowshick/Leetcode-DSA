@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0143-reorder-list) |
+| [0225-implement-stack-using-queues](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0234-palindrome-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2487-remove-nodes-from-linked-list) |
@@ -142,4 +143,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1148-article-views-i](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1148-article-views-i) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
