@@ -1,7 +1,7 @@
 class MyStack {
 
     Queue<Integer> q1=new LinkedList<>();
-    Queue<Integer> q2=new LinkedList<>();
+    
 
 
     public MyStack() {
@@ -9,15 +9,12 @@ class MyStack {
     }
     
     public void push(int x) {
-        q2.offer(x);
-        while(!q1.isEmpty())
+        q1.offer(x);
+        int s=q1.size();
+        for(int i=0;i<s-1;i++)
         {
-            q2.offer(q1.poll());
+            q1.offer(q1.poll());
         }
-
-        Queue<Integer> temp=q1;
-        q1=q2;
-        q2=temp;
     }
     
     public int pop() {
