@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0179-largest-number](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0205-isomorphic-strings) |
 | [1021-remove-outermost-parentheses](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1021-remove-outermost-parentheses) |
 ## Linked List
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0147-insertion-sort-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0148-sort-list) |
+| [0179-largest-number](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0179-largest-number) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 ## Merge Sort
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0001-two-sum) |
 | [0137-single-number-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0179-largest-number](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0179-largest-number) |
 | [0228-summary-ranges](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0228-summary-ranges) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0496-next-greater-element-i](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
@@ -187,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0179-largest-number](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0179-largest-number) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
