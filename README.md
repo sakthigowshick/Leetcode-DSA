@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0179-largest-number](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0179-largest-number) |
 | [0228-summary-ranges](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0228-summary-ranges) |
+| [0300-longest-increasing-subsequence](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0496-next-greater-element-i](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0498-diagonal-traverse) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 ## Greedy
 |  |
@@ -202,4 +204,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0498-diagonal-traverse](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0498-diagonal-traverse) |
+## Binary Search
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
