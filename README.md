@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1019-next-greater-node-in-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1861-rotating-the-box](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1861-rotating-the-box) |
+| [2439-minimize-maximum-of-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2439-minimize-maximum-of-array) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0152-maximum-product-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
+| [2439-minimize-maximum-of-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2439-minimize-maximum-of-array) |
 ## Greedy
 |  |
 | ------- |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
+| [2439-minimize-maximum-of-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2439-minimize-maximum-of-array) |
 ## Matrix
 |  |
 | ------- |
@@ -216,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
+| [2439-minimize-maximum-of-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2439-minimize-maximum-of-array) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -224,4 +228,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0387-first-unique-character-in-a-string) |
+## Prefix Sum
+|  |
+| ------- |
+| [2439-minimize-maximum-of-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2439-minimize-maximum-of-array) |
 <!---LeetCode Topics End-->
