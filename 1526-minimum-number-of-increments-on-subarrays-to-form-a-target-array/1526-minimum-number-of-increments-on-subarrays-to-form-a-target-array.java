@@ -14,10 +14,8 @@ class Solution {
             curr=q.poll();
             if(curr>prev)
             {
-                ans=ans+(curr-prev);
-               
+                ans+=(curr-prev);
             }
-             System.out.println(prev);
             prev=curr;
 
         }
