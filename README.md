@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0001-two-sum) |
 | [0075-sort-colors](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0152-maximum-product-subarray) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0137-single-number-ii) |
 ## String Matching
 |  |
@@ -248,4 +250,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
