@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0498-diagonal-traverse) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1019-next-greater-node-in-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1019-next-greater-node-in-linked-list) |
+| [1222-queens-that-can-attack-the-king](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1222-queens-that-can-attack-the-king) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1861-rotating-the-box](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1861-rotating-the-box) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
@@ -216,11 +217,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0498-diagonal-traverse](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0498-diagonal-traverse) |
+| [1222-queens-that-can-attack-the-king](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1222-queens-that-can-attack-the-king) |
 | [1861-rotating-the-box](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1861-rotating-the-box) |
 ## Simulation
 |  |
 | ------- |
 | [0498-diagonal-traverse](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0498-diagonal-traverse) |
+| [1222-queens-that-can-attack-the-king](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1222-queens-that-can-attack-the-king) |
 ## Binary Search
 |  |
 | ------- |
