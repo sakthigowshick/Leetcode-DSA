@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0844-backspace-string-compare](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Linked List
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0234-palindrome-linked-list) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0844-backspace-string-compare](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [1861-rotating-the-box](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1861-rotating-the-box) |
 ## Floyd's Cycle Finding Algorithm
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0844-backspace-string-compare](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [1019-next-greater-node-in-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -230,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0498-diagonal-traverse](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0498-diagonal-traverse) |
+| [0844-backspace-string-compare](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [1222-queens-that-can-attack-the-king](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1222-queens-that-can-attack-the-king) |
 ## Binary Search
 |  |
