@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0071-simplify-path](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0071-simplify-path) |
 | [0179-largest-number](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0387-first-unique-character-in-a-string) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0155-min-stack) |
