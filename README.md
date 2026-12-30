@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1544-make-the-string-great](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1544-make-the-string-great) |
+| [2390-removing-stars-from-a-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Linked List
 |  |
 | ------- |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1544-make-the-string-great](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1544-make-the-string-great) |
+| [2390-removing-stars-from-a-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2390-removing-stars-from-a-string) |
 | [2487-remove-nodes-from-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2487-remove-nodes-from-linked-list) |
 ## Recursion
 |  |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0498-diagonal-traverse) |
 | [0844-backspace-string-compare](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [1222-queens-that-can-attack-the-king](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1222-queens-that-can-attack-the-king) |
+| [2390-removing-stars-from-a-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Binary Search
 |  |
 | ------- |
