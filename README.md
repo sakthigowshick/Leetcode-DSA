@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1019-next-greater-node-in-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1021-remove-outermost-parentheses) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0503-next-greater-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0739-daily-temperatures](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0901-online-stock-span) |
 | [1019-next-greater-node-in-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [2487-remove-nodes-from-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2487-remove-nodes-from-linked-list) |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0225-implement-stack-using-queues) |
+| [0901-online-stock-span](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
 | ------- |
@@ -306,4 +309,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0078-subsets) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
