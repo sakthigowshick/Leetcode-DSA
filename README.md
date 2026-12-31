@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0227-basic-calculator-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0394-decode-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0402-remove-k-digits) |
 | [0844-backspace-string-compare](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0227-basic-calculator-ii) |
 | [0234-palindrome-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0503-next-greater-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0503-next-greater-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -257,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0179-largest-number) |
+| [0402-remove-k-digits](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0402-remove-k-digits) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
