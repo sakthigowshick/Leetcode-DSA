@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0503-next-greater-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0228-summary-ranges](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0228-summary-ranges) |
 | [0300-longest-increasing-subsequence](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0456-132-pattern](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0498-diagonal-traverse) |
 | [0503-next-greater-element-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0503-next-greater-element-ii) |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0503-next-greater-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -291,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
+| [0456-132-pattern](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0456-132-pattern) |
 | [2439-minimize-maximum-of-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2439-minimize-maximum-of-array) |
 ## Longest Increasing Subsequence
 |  |
@@ -325,4 +329,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0901-online-stock-span) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
