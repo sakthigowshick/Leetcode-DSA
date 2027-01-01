@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1019-next-greater-node-in-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [1222-queens-that-can-attack-the-king](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1222-queens-that-can-attack-the-king) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
+| [1535-find-the-winner-of-an-array-game](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1535-find-the-winner-of-an-array-game) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1861-rotating-the-box](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1861-rotating-the-box) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [0946-validate-stack-sequences](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0946-validate-stack-sequences) |
 | [1222-queens-that-can-attack-the-king](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1222-queens-that-can-attack-the-king) |
+| [1535-find-the-winner-of-an-array-game](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1535-find-the-winner-of-an-array-game) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2390-removing-stars-from-a-string](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Binary Search
