@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0227-basic-calculator-ii) |
+| [0319-bulb-switcher](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0319-bulb-switcher) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
@@ -351,4 +352,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0456-132-pattern) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
