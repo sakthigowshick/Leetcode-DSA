@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
+| [0853-car-fleet](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0853-car-fleet) |
 | [0856-score-of-parentheses](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0856-score-of-parentheses) |
 | [0901-online-stock-span](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0907-sum-of-subarray-minimums) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0179-largest-number) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0853-car-fleet](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0853-car-fleet) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 ## Merge Sort
 |  |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0636-exclusive-time-of-functions](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0636-exclusive-time-of-functions) |
 | [0735-asteroid-collision](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [0946-validate-stack-sequences](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0946-validate-stack-sequences) |
 | [0962-maximum-width-ramp](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0962-maximum-width-ramp) |
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0503-next-greater-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0739-daily-temperatures](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [0962-maximum-width-ramp](https://github.com/sakthigowshick/Leetcode-DSA/tree/master/0962-maximum-width-ramp) |
